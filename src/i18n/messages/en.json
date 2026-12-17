@@ -1,0 +1,46 @@
+{
+  "Metadata": {
+    "description": "Mingleo — an application with Supabase authentication."
+  },
+  "Common": {
+    "user": "User",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "language": "Language"
+  },
+  "Header": {
+    "dashboard": "Dashboard",
+    "login": "Sign in",
+    "languageName": "English"
+  },
+  "LoginPage": {
+    "title": "Sign in",
+    "description": "Use your account credentials."
+  },
+  "LoginForm": {
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "pending": "Signing in…",
+    "missingCredentials": "Enter your email and password.",
+    "invalidCredentials": "Invalid email or password."
+  },
+  "Dashboard": {
+    "title": "User dashboard",
+    "signedInAs": "Signed in as"
+  },
+  "Validation": {
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "password": "Password"
+    },
+    "required": "{field} is required.",
+    "invalidEmail": "Enter a valid email address.",
+    "digitRequired": "{field} must contain at least one digit.",
+    "capitalRequired": "{field} must contain at least one uppercase letter.",
+    "min": "{field} must be at least {min} characters.",
+    "max": "{field} must be at most {max} characters."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "Metadata": {
+    "description": "Mingleo — aplikacja z uwierzytelnianiem Supabase."
+  },
+  "Common": {
+    "user": "Użytkownik",
+    "login": "Zaloguj się",
+    "logout": "Wyloguj",
+    "language": "Język"
+  },
+  "Header": {
+    "dashboard": "Panel",
+    "login": "Logowanie",
+    "languageName": "Polski"
+  },
+  "LoginPage": {
+    "title": "Zaloguj się",
+    "description": "Użyj danych swojego konta."
+  },
+  "LoginForm": {
+    "email": "E-mail",
+    "password": "Hasło",
+    "submit": "Zaloguj się",
+    "pending": "Logowanie…",
+    "missingCredentials": "Podaj e-mail i hasło.",
+    "invalidCredentials": "Nieprawidłowy e-mail lub hasło."
+  },
+  "Dashboard": {
+    "title": "Panel użytkownika",
+    "signedInAs": "Zalogowano jako"
+  },
+  "Validation": {
+    "fields": {
+      "firstName": "Imię",
+      "lastName": "Nazwisko",
+      "email": "E-mail",
+      "password": "Hasło"
+    },
+    "required": "{field} jest wymagane.",
+    "invalidEmail": "Podaj prawidłowy adres e-mail.",
+    "digitRequired": "{field} musi zawierać co najmniej jedną cyfrę.",
+    "capitalRequired": "{field} musi zawierać co najmniej jedną wielką literę.",
+    "min": "{field} musi mieć co najmniej {min} znaków.",
+    "max": "{field} może mieć maksymalnie {max} znaków."
+  }
+}
